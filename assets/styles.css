@@ -424,6 +424,7 @@ section{padding-block:clamp(64px,8vw,128px)}
 .menu-cat{border-top:1px solid var(--accent);padding-top:var(--space-4)}
 .menu-cat h3{font-family:var(--font-display);font-size:1.35rem;letter-spacing:.02em;margin-bottom:var(--space-3)}
 .menu-cat p{color:var(--muted);font-size:var(--text-base);line-height:1.6}
+.menu-cat .menu-price{color:var(--accent);font-weight:700;font-size:1rem;margin-top:var(--space-2)}
 .menu-note{text-align:center;color:var(--muted);font-size:var(--text-sm);margin-top:var(--space-8);max-width:50ch;margin-inline:auto}
 @media(max-width:760px){.menu-cats{grid-template-columns:1fr;gap:var(--space-6)}}
 
@@ -463,6 +464,18 @@ section{padding-block:clamp(64px,8vw,128px)}
 .hg-since{font-family:var(--font-display);font-weight:500;font-size:.62em;letter-spacing:.01em;
   color:rgba(245,241,234,.86);white-space:nowrap}
 @media(max-width:640px){.hg-tagline{font-size:clamp(2rem,8vw,2.6rem);margin-bottom:clamp(2rem,9vh,3.4rem)}}
+
+/* === PAKIET ZAUFANIA (dyskretna plakietka oceny w rogu hero + karty realnych opinii) === */
+.hg-rate{position:absolute;right:clamp(1.4rem,5vw,4rem);bottom:clamp(2.6rem,7vh,5rem);z-index:2;margin:0;
+  font-size:.92rem;font-weight:600;letter-spacing:.02em;color:#f5f1ea;white-space:nowrap;
+  background:rgba(8,6,4,.5);border:1px solid rgba(245,241,234,.28);border-radius:999px;padding:.5rem 1.05rem}
+@media(max-width:640px){.hg-rate{right:1rem;bottom:.9rem;font-size:.8rem;padding:.4rem .8rem}}
+.opinie{background:var(--paper-2)}
+.opinie-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:var(--space-6);margin-top:var(--space-8)}
+.op-card{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-3)}
+.op-star{color:var(--accent);letter-spacing:.1em;font-size:.95rem}
+.op-card blockquote{margin:0;color:var(--muted);font-size:var(--text-base);line-height:1.6}
+.op-autor{font-family:var(--font-display);font-weight:700;color:var(--ink);font-size:.95rem}
 
 /* ============================================================
    NAWIGACJA GASTRO - styl NOBU (research wf_d6d990de + wf_a8c0864c, żywy kod noburestaurants.com).
